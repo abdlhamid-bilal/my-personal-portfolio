@@ -8,6 +8,7 @@ import Competitions from './components/Competitions';
 import ScientificWork from './components/ScientificWork';
 import TypeWriter from 'typewriter-effect'
 import Contact from './components/Contact';
+import CV from './components/CV';
 
 const songPaths = [
   "/assets/sounds/songs/song1.mp3",
@@ -157,6 +158,7 @@ function App() {
     else if (activeView === 'projects') ContentComponent = <Projects />;
     else if (activeView === 'scientificwork') ContentComponent = <ScientificWork />;
     else if (activeView === 'contact') ContentComponent = <Contact />;
+    else if (activeView === 'cv') ContentComponent = <CV />;
 
     return (
       <motion.div
@@ -184,6 +186,7 @@ function App() {
         <MainButton label={"Competitions"} onClick={() => setActiveView('competitions')} />
         <MainButton label={"Projects"} onClick={() => setActiveView('projects')} />
         <MainButton label={"Scientific Work"} onClick={() => setActiveView('scientificwork')} />
+        <MainButton label={"CV"} onClick={() => setActiveView('cv')} />
         <MainButton label={"Contact"} onClick={() => setActiveView('contact')} />
       </nav>
 
