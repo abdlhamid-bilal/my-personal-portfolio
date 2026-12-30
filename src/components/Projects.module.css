@@ -136,3 +136,29 @@
     transform: translateY(-2px);
     box-shadow: 0 5px 15px var(--accent-glow);
 }
+
+/* Screenshot fills the card, name underneath */
+.featured {
+    height: 250px;
+    padding: 0 0 1rem;
+    gap: 0.9rem;
+    justify-content: flex-start;
+}
+
+.featured img {
+    width: 100%;
+    max-width: 100%;
+    height: 185px;
+    max-height: none;
+    object-fit: cover;
+}
+
+.status {
+    display: inline-block;
+    margin: 0;
+    padding: 0.25rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}

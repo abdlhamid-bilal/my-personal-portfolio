@@ -14,3 +14,8 @@
     border-radius: 16px;
     background: var(--bg-card);
 }
+
+.fallback {
+    width: 100%;
+    height: auto;
+}

@@ -1,16 +1,22 @@
 import styles from './CV.module.css';
 
-const CV_FILE_URL = "https://drive.google.com/file/d/1boHQIcW1cmBPau3yj72qeMbXb_mn6x-x";
+const CV_FILE_URL = "/CV_Abdlhamid_Bilal.pdf";
 
 function CV() {
     return (
         <div className={styles.container}>
-            <iframe
+            {/* Browsers without a built-in PDF viewer (Android) show the picture instead */}
+            <object
                 className={styles.viewer}
-                src={`${CV_FILE_URL}/preview`}
-                title="CV of Abdlhamid Bilal"
-            />
-            <a href={`${CV_FILE_URL}/view`} target="_blank" rel="noopener noreferrer">
+                data={CV_FILE_URL}
+                type="application/pdf"
+                aria-label="CV of Abdlhamid Bilal"
+            >
+                <a href={CV_FILE_URL}>
+                    <img className={styles.fallback} src="/assets/cv.webp" alt="CV of Abdlhamid Bilal" />
+                </a>
+            </object>
+            <a href={CV_FILE_URL} target="_blank" rel="noopener noreferrer">
                 Open CV in a new tab
             </a>
         </div>
