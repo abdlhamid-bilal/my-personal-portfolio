@@ -37,7 +37,7 @@ function Projects() {
             tech: ["React", "TypeScript", "Python", "Linux", "systemd", "nftables"]
         },
         "Escalation": {
-            link: "https://escalation.abdlhamid-bilal.de",
+            link: "https://escalationparty.com",
             linkLabel: "Play now",
             imgPath: "/assets/escalation.jpg",
             description: "Party game for one TV and up to eight phones. Eight fast mini games against each other, no app and no sign-up: open the page on the TV, scan the code, play. Available in English and German.",
