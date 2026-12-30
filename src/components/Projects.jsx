@@ -36,11 +36,11 @@ function Projects() {
             purpose: "I wanted something for kids that trains thinking instead of scrolling. No ads, no feeds, no internet.",
             tech: ["React", "TypeScript", "Python", "Linux", "systemd", "nftables"]
         },
-        "Eskalation": {
-            link: "https://eskalation.abdlhamid-bilal.de",
+        "Escalation": {
+            link: "https://escalation.abdlhamid-bilal.de",
             linkLabel: "Play now",
-            imgPath: "/assets/eskalation.jpg",
-            description: "Party game for one TV and up to eight phones. Eight fast mini games against each other, no app and no sign-up: open the page on the TV, scan the code, play. The game itself is in German.",
+            imgPath: "/assets/escalation.jpg",
+            description: "Party game for one TV and up to eight phones. Eight fast mini games against each other, no app and no sign-up: open the page on the TV, scan the code, play. Available in English and German.",
             purpose: "Built for New Year's Eve 2026 with friends. The server calculates everything 30 times a second, the phones are just controllers.",
             tech: ["Python", "asyncio", "WebSockets", "JavaScript", "Canvas", "Docker"]
         },
@@ -229,7 +229,7 @@ function Projects() {
 
                 <h3>Latest projects</h3>
                 <div className={styles.projectsContainer}>
-                    {["Digitize", "Playbox", "Eskalation", "Move Explainer for Lichess", "Trickbetrüger"].map((name) => (
+                    {["Digitize", "Playbox", "Escalation", "Move Explainer for Lichess", "Trickbetrüger"].map((name) => (
                         <Fragment key={name}>{buttonComponent(name, true)}</Fragment>
                     ))}
                 </div>
