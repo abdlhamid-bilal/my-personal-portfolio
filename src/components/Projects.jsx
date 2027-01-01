@@ -37,9 +37,8 @@ function Projects() {
             tech: ["React", "TypeScript", "Python", "Linux", "systemd", "nftables"]
         },
         "Escalation": {
-            link: "https://escalationparty.com",
-            linkLabel: "Play now",
             imgPath: "/assets/escalation.jpg",
+            status: "Release in preparation",
             description: "Party game for one TV and up to eight phones. Eight fast mini games against each other, no app and no sign-up: open the page on the TV, scan the code, play. Available in English and German.",
             purpose: "Built for New Year's Eve 2026 with friends. The server calculates everything 30 times a second, the phones are just controllers.",
             tech: ["Python", "asyncio", "WebSockets", "JavaScript", "Canvas", "Docker"]
